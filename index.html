@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huffman Tree Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Huffman Tree Builder</h1>
+            <p class="subtitle">Huffman coding is a compression algorithm that assigns variable-length codes to characters based on their frequencies. More frequent characters get shorter codes.</p>
+        </header>
+
+        <main>
+            <!-- Input Section -->
+            <section class="card" id="input-section">
+                <h2>Input Text</h2>
+                <textarea id="input-text" rows="4" placeholder="Enter your text here...">huffman coding example</textarea>
+                <div class="button-group">
+                    <button id="build-btn" class="btn btn-primary">Build Huffman Tree</button>
+                    <button id="reset-btn" class="btn btn-secondary">Reset</button>
+                </div>
+            </section>
+
+            <!-- Frequency Table Section -->
+            <section class="card" id="frequency-section" style="display: none;">
+                <h2>Character Frequencies</h2>
+                <div id="frequency-table"></div>
+            </section>
+
+            <!-- Visualization Section -->
+            <section class="card" id="visualization-section" style="display: none;">
+                <div class="viz-header">
+                    <h2>Tree Construction</h2>
+                    <div class="controls">
+                        <span id="step-counter">Step 0 of 0</span>
+                        <button id="prev-step-btn" class="btn btn-small" disabled>Previous</button>
+                        <button id="next-step-btn" class="btn btn-small">Next Step</button>
+                    </div>
+                </div>
+                <div id="step-description" class="step-info"></div>
+                <div class="canvas-container">
+                    <canvas id="tree-canvas" width="1000" height="600"></canvas>
+                </div>
+            </section>
+
+            <!-- Huffman Codes Section -->
+            <section class="card" id="codes-section" style="display: none;">
+                <h2>Huffman Codes</h2>
+                <div id="codes-table"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
